@@ -1,31 +1,40 @@
-# Conectar el repositorio con Netlify
+# Despliegue en Netlify
 
-El proyecto de Netlify ya existe:
+El catálogo está publicado en:
 
-- https://yosbyte-telefonos.netlify.app/
-- Panel: https://app.netlify.com/projects/yosbyte-telefonos/overview
+- https://josbyte-telefonos.netlify.app/
+- Panel: https://app.netlify.com/projects/josbyte-telefonos/overview
+- Repositorio: https://github.com/yadrieltechnologies/josbyte-telefonos
 
-El repositorio nuevo es:
+## Estado actual
 
-- https://github.com/yadrieltechnologies/josbyte-telefonos
+El sitio se desplegó manualmente subiendo el contenido del repositorio como ZIP
+al proyecto `josbyte-telefonos` de Netlify. La URL ya está activa y muestra los
+171 productos del catálogo.
 
-## Opción A — Vincular el proyecto existente (recomendada)
+El proyecto está en el equipo `braylinmon071` de Netlify. La cuenta
+`monterocristal18` no tiene créditos de despliegue en este momento, por eso no
+se usó para publicar.
 
-1. Entra a https://app.netlify.com/projects/yosbyte-telefonos/overview
-2. Abre **Project configuration** (o **Site configuration**).
+## Vincular el repositorio (recomendado)
+
+Para que cada push a `main` publique automáticamente:
+
+1. Entra a https://app.netlify.com/projects/josbyte-telefonos/overview
+2. Abre **Project configuration**.
 3. Ve a **Build & deploy** → **Continuous deployment**.
 4. Pulsa **Link repository** / **Manage repository**.
-5. Elige **GitHub** y autoriza el acceso si Netlify lo pide.
+5. Elige **GitHub** y autoriza el acceso al repositorio.
 6. Selecciona `yadrieltechnologies/josbyte-telefonos`.
 7. Configura:
    - Branch to deploy: `main`
    - Build command: vacío
    - Publish directory: `.`
-8. Guarda y pulsa **Deploy site** (o haz un push a `main`).
+8. Guarda y haz un push a `main`.
 
-Netlify conservará la URL actual `https://yosbyte-telefonos.netlify.app/`.
+Netlify conservará la URL `https://josbyte-telefonos.netlify.app/`.
 
-## Opción B — Desplegar desde la terminal
+## Desplegar desde la terminal
 
 Requiere iniciar sesión en Netlify:
 
@@ -33,15 +42,15 @@ Requiere iniciar sesión en Netlify:
 npx netlify-cli login
 cd C:\Users\Trifusion\Desktop\abdias\repos\josbyte-telefonos
 npx netlify-cli link
-# elegir "Link to an existing project" y seleccionar yosbyte-telefonos
+# elegir "Link to an existing project" y seleccionar josbyte-telefonos
 npx netlify-cli deploy --prod --dir .
 ```
 
 ## Verificación
 
-Después del despliegue, abrir:
+Después de cada despliegue, abrir:
 
-- https://yosbyte-telefonos.netlify.app/
+- https://josbyte-telefonos.netlify.app/
 
 Comprobar que el encabezado muestre:
 
@@ -49,4 +58,5 @@ Comprobar que el encabezado muestre:
 - Instagram: **@josbyte_technology**
 - Ubicación: ficha **JOSBYTE TECHNOLOGY** en Google Maps
 
-Y que el logo sea el de JOSBYTE TECHNOLOGY.
+Y que el logo sea el de JOSBYTE TECHNOLOGY y que el catálogo cargue los 171
+productos.
