@@ -19,13 +19,20 @@ Catálogo web de JOSBYTE TECHNOLOGY publicado en:
 
 ## Publicación
 
-El sitio es estático. Netlify publica la raíz del repositorio:
+El sitio es estático. Para Netlify:
 
 - Build command: vacío
 - Publish directory: `.`
 - Rama de producción: `main`
 
-Cada push a `main` actualiza automáticamente https://yosbyte-telefonos.netlify.app/.
+Una vez vinculado este repositorio al proyecto `yosbyte-telefonos` de Netlify,
+cada push a `main` actualizará automáticamente https://yosbyte-telefonos.netlify.app/.
+
+Mientras se completa esa vinculación, hay una vista previa en GitHub Pages:
+
+- https://yadrieltechnologies.github.io/josbyte-telefonos/
+
+Los pasos detallados para conectar Netlify están en `DEPLOY.md`.
 
 ## Datos del catálogo
 
